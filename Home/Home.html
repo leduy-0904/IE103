@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ANDIFI</title>
+    <link rel="stylesheet" href="../Global.css">
+    <link rel="stylesheet" href="./Home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libertinus+Keyboard&family=Rajdhani:wght@300;400;500;600;700&display=swap&family=Montserrat:wght@400;500;700&display=swap&family=Homemade+Apple&family=Homemade+Apple&family=Outfit:wght@100..900" rel="stylesheet">
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+<div class="container">
+        <header class="header ">
+            <div class="grid wide">
+                <div class="row row-header">
+                    <div class="col xxl-6 xl-6 l-5 m-4 c-4">
+                        <div class="header-left">
+                            <div class="menu-button" id="menu-button">
+                                <div class="hamburger-menu">
+                                </div>
+                                <div class="hamburger-menu-title">MENU</div>
+                            </div>
+                            <div class="autocomplete-search desktop">
+                                <div class="search">
+                                    <div class="search-icon">
+                                        <i class="fa-solid fa-magnifying-glass"></i>
+                                    </div>
+                                    <input type="search" placeholder="Search" class="search-input" aria-label="Search"/>
+                                    <div class="search-results">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col xxl-3 xl-3 l-4 m-4 m-o-1 c-4 no-gutters">
+                        <p class="logo">
+                            <a href="Home.html" style ="color : var(--text-color)">
+                             ANDIFI
+                            </a>
+                        </p>
+                    </div>
+                    <div class="col xxl-3 xl-3 l-3 m-3 c-4">
+                        <div class="header-right">
+                            <div class="user" id="user-button">
+                                <div class="user-icon"><i class="fa-regular fa-user"></i></div>
+                                <div class="user-title">
+                                    USER
+                                </div>
+                            </div>
+                            <a href="../Cart/Cart.html" class="cart">
+                                <div class="cart-icon">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                </div>
+                                <div class="cart-title">
+                                    CART
+                                </div>
+                            </a>
+                            <div class="language-wrapper">
+                                <div class="language-button">
+
+                                </div>
+
+                                <div class="language-dropdown hidden">
+                                    <ul>
+                                        <li data-lang="en">
+                                            <img src="../public/images/united-states.png" alt="">
+                                            <span>English</span>
+                                        </li>
+                                        <li data-lang="vi">
+                                            <img src="../public/images/vietnam.png" alt="">
+                                            <span>VietNam</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row row-autocomplete-search-responsive">
+                    <div class="col l-12 m-12 c-12">
+                        <div class="autocomplete-search-responsive">
+                            <div class="search">
+                                <div class="search-icon">
+                                    <i class="fa-solid fa-magnifying-glass"></i>
+                                </div>
+                                <input type="search" placeholder="Search" class="search-input" aria-label="Search"/>
+                                <div class="search-results">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </header>
+        <main class="content">
+            <div class="content-introduction grid">
+                <div class="row">
+                    <aside class="sidebar col l-6 l-o-1 xl-6 xxl-6">
+                        <div>
+                            <div>
+                                TRENDY STYLE
+                            </div>
+                            <h1><strong>FASHION</strong> <br> DRESS 2025</h1>
+                            <p class="information">
+
+                            </p>
+                            <div class="knowMore-button"></div>
+                        </div>
+                    </aside>
+                    <aside class="slider col l-3 l-o-1 xl-3  xl-o-1 xxl-3 xxl-o-1  no-gutters">
+                        <div class="slides">
+                            <img src="https://media.voguearabia.com/photos/677e1ee13281e8d370ffe9e3/3:4/w_1920,c_limit/GettyImages-2174502363.jpg"
+                                 class="slide active"/>
+                            <img src="https://media.voguearabia.com/photos/677e1ee30a7dde8f939aab83/master/w_1600,c_limit/00024-sia-arnika-spring-2025-ready-to-wear-berlin-credit-berlinfw.jpg"
+                                 class="slide"/>
+                            <img src="https://media.voguearabia.com/photos/677e1ee63281e8d370ffe9e6/master/w_1600,c_limit/00008-ottolinger-spring-2025-ready-to-wear-credit-gorunway.jpg"
+                                 class="slide"/>
+                            <img src="https://media.voguearabia.com/photos/677e1ee83281e8d370ffe9e9/master/w_1600,c_limit/00020-saint-laurent-spring-2025-ready-to-wear-credit-gorunway.jpg"
+                                 class="slide"/>
+                            <img src="https://media.voguearabia.com/photos/677e1eea3281e8d370ffe9eb/master/w_1600,c_limit/00024-lauren-manoogian-spring-2025-ready-to-wear-credit-brand.jpg"
+                                 class="slide"/>
+                        </div>
+                        <div class="bottom-center">
+                            <div class="indicators">
+                                <span class="dot active" onclick="showSlide(0)"></span>
+                                <span class="dot" onclick="showSlide(1)"></span>
+                                <span class="dot" onclick="showSlide(2)"></span>
+                                <span class="dot" onclick="showSlide(3)"></span>
+                                <span class="dot" onclick="showSlide(4)"></span>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+            <div class="content-productions">
+                <div class="grid wide">
+                    <div class="row no-gutters">
+                        <a href="../Productions/Productions.html?type=dresses&page=1" class=" col xxl-2 xl-4 l-4 m-6 c-12 no-gutters ">
+                            <div class="content-production">
+                                <img class="production-img1"
+                                    src="https://modcloth.com/cdn/shop/files/208618_MMSH_HP_1.jpg?v=1755892113&width=1080"
+                                    alt="">
+                                <img class="production-img2" src="https://modcloth.com/cdn/shop/files/208618_MMSH_HP_6_2.jpg?v=1755892113&width=1080"
+                                     alt="" >
+                            </div>
+                        </a>
+                        <a href="../Productions/Productions.html?type=tops&page=1" class=" col xxl-2 xl-4 l-4 m-6 c-12 no-gutters ">
+                            <div class="content-production"><img class="production-img1"
+                                    src="https://modcloth.com/cdn/shop/files/208718_DKTEA_HP_1-2.jpg?v=1759238088&width=640"
+                                    alt="">
+                                <img src="https://modcloth.com/cdn/shop/files/208628_BKW_HP_7.jpg?v=1759238088&width=1080"
+                                     alt="" class="production-img2"></div>
+
+                        </a>
+                        <a href="../Productions/Productions.html?type=bottoms&page=1" class=" col xxl-2 xl-4 l-4 m-6 c-12 no-gutters ">
+                            <div class="content-production"><img class="production-img1"
+                                    src="https://modcloth.com/cdn/shop/files/208601_BLK_HP_5.jpg?v=1761313626&width=1080"
+                                    alt="">
+                                <img src="https://modcloth.com/cdn/shop/files/208601_BLK_HP_1.jpg?v=1761313626&width=1080"
+                                     alt="" class="production-img2"></div>
+                        </a>
+                        <a href="../Productions/Productions.html?type=jewelry&page=1" class="col xxl-2 xl-4 l-4 m-6 c-12 no-gutters ">
+                            <div class="content-production"><img class="production-img1"
+                                                                 src="https://minas-designs.com/wp-content/uploads/2025/02/E-960-S-THE-CLIO-EARRINGS-min-2048x2048.jpg"
+                                                                 alt="">
+                                <img src="https://minas-designs.com/wp-content/uploads/2025/02/e961-s-hq-2048x2048.jpg"
+                                     alt=""
+                                     class="production-img2"></div>
+                        </a>
+                        <a href="../Productions/Productions.html?type=shoes&page=1" class="col xxl-2 xl-4 l-4 m-6 c-12 no-gutters ">
+                            <div class="content-production"><img class="production-img2"
+                                    src="https://product.hstatic.net/200000033444/product/2_067c35f6d9d14e709aef62db5b0488d8_grande.jpg"
+                                    alt="">
+                                <img src="https://product.hstatic.net/200000033444/product/1_bf6806d1c2d343449d296d565f2b3aeb_master.jpg"
+                                     alt="" class="production-img1"></div>
+                        </a>
+                        <a href="../Productions/Productions.html?type=bags&page=1" class="col xxl-2 xl-4 l-4 m-6 c-12 no-gutters ">
+                            <div class="content-production"><img class="production-img1"
+                                                                 src="https://vn.louisvuitton.com/images/is/image/lv/1/PP_VP_L/louis-vuitton-side-trunk-gm--M15154_PM2_Front%20view.png?wid=1090&hei=1090"
+                                                                 alt="">
+                                <img src="https://vn.louisvuitton.com/images/is/image/lv/1/PP_VP_L/louis-vuitton-side-trunk-gm--M15154_PM1_Worn%20view.png?wid=1090&hei=1090"
+                                     alt="" class="production-img2"></div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="content-sales grid wide">
+                <div>
+                    <div class="sale-title ">Sales</div>
+                    <div class="row row-sale">
+                        <div class="col xxl-3--5 xl-3 l-3 m-8 c-12">
+                            <a href="../Productions/Productions.html?type=sale&page=1" class="sale-item">
+                                <img src="https://tinma.vn/wp-content/uploads/2024/04/ao-dai-tet-2024-4-3.jpg" alt="">
+                            </a>
+                        </div>
+                        <div class="col xxl-3--5 xl-3 l-3 m-8 c-12">
+                            <a href="../Productions/Productions.html?type=sale&page=1" class="sale-item">
+                                <img src="https://www.yellowbrick.co/wp-content/uploads/2023/08/fashion_blog_styling_blog_two-models-min-1024x683.jpg"
+                                     alt="">
+                            </a>
+                        </div>
+                        <div class="col xxl-3--5 xl-3 l-3 m-8 c-12">
+                            <a href="../Productions/Productions.html?type=sale&page=1" class="sale-item">
+                                <img src="https://down-vn.img.susercontent.com/file/vn-11134201-7ra0g-m7kipyrmx0jg97@resize_w900_nl.webp"
+                                     alt="">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <footer class="footer">
+        <div class="grid wide">
+            <div class="row">
+                <div class="col xxl-3 xl-3 l-3 m-6 c-12">
+                    <div class="footer-list">
+                        <div class="footer-title">ANDIFI</div>
+                        <div class="footer-gmail">ANDIFI@gmail.com</div>
+                        <div class="footer-icon">
+                            <a href=""><i class="fa-regular fa-envelope"></i></a>
+                            <a href=""><i class="fa-brands fa-facebook"></i></a>
+                            <a href=""><i class="fa-brands fa-instagram"></i></a>
+                            <a href=""><i class="fa-brands fa-tiktok"></i></a>
+                            <a href=""><i class="fa-brands fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col xxl-3 xl-3 l-3 m-6 c-12">
+                    <div class="footer-list">
+                        <div class="footer-title">ACCOUNT</div>
+                        <a href="" class="footer-item">Order Status</a>
+                        <a href="" class="footer-item">ModSquad Rewards</a>
+                        <a href="" class="footer-item">Give 20%, Get 20%</a>
+                        <a href="" class="footer-item">Leave a Review</a>
+                        <a href="" class="footer-item">Your California Privacy Rights</a>
+                    </div>
+                </div>
+                <div class="col xxl-3 xl-3 l-3 m-6 c-12">
+                    <div class="footer-list">
+                        <div class="footer-title">HELP</div>
+                        <a class="footer-item" href="">FAQ</a>
+                        <a class="footer-item" href="">Return Policy</a>
+                        <a class="footer-item" href="">Shipping Information</a>
+                        <a class="footer-item" href="">Sizing Guide / Size Charts</a>
+                        <a class="footer-item" href="">Customer Care</a>
+                    </div>
+                </div>
+                <div class="col xxl-3 xl-3 l-3 m-6 c-12">
+                    <div class="footer-list">
+                        <div class="footer-title">COMPANY</div>
+                        <a href="" class="footer-item">About Us</a>
+                        <a href="" class="footer-item">The Mod Blog</a>
+                        <a href="" class="footer-item">Customer Testimonials</a>
+                        <a href="" class="footer-item">ANDIFI Gift Cards</a>
+                        <a href="" class="footer-item">Shop and Trade on ANDIFI</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-powered">
+            <div class="grid wide">
+                <div class="row row-powered">
+                    <div class="col xxl-9 xl-9 l-9 m-6 c-12 col-powered">
+                        <a class="footer-powered-text" href="">Copyright © 2025 ANDIFI Powered by Phòng khtc UIT.</a>
+                    </div>
+                    <div class="col xxl-3 xl-3 l-3 m-6 c-12 col-powered">
+                        <div class="footer-pay">
+                            <a href=""><i class="fa-brands fa-cc-paypal"></i></a>
+                            <a href=""><i class="fa-brands fa-cc-visa"></i></a>
+                            <a href=""><i class="fa-brands fa-cc-mastercard"></i></a>
+                            <a href=""><i class="fa-brands fa-cc-apple-pay"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</div>
+<div class="menu-modal" id="menu-modal">
+    <div class="menu-modal-left">
+        <header class="menu-modal-header">
+            <div>
+                <div class="menu-modal-title">MENU</div>
+            </div>
+            <div class="menu-modal-close" id="menu-modal-close">
+                <div></div>
+            </div>
+        </header>
+        <div class="menu-modal-list">
+        </div>
+    </div>
+    <div class="menu-modal-right">
+    </div>
+</div>
+<!--toast-->
+<div id="toast-container"></div>
+<!--        Modal user -->
+
+<div class="user-modal" id="user-modal">
+    <div class="user-modal-overlay">
+    </div>
+    <!--        Modal user login-->
+
+    <div class="user-modal-login" id="user-modal-login">
+        <div class="user-modal-login-header">
+            <div>
+                <div class="login-register">
+                    <div class="login">LOGIN</div>
+                    <div class="register" id="register">
+                        <div>REGISTER</div>
+                    </div>
+                </div>
+                <div class="login-icon" id="login-icon">
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <i class="fa-brands fa-google" id="googleLoginBtn"></i>
+                    <i class="fa-brands fa-apple"></i>
+                </div>
+            </div>
+            <div class="user-close-modal" id="user-close-modal"></div>
+        </div>
+        <form class="user-modal-login-form" id="user-modal-login-form">
+            <div class="input-login-register">
+                <input type="text" id="emailLogin" required >
+                <label>EMAIL</label>
+                <div class="input-close"></div>
+            </div>
+            <div class="input-login-register">
+                <input type="password" id="passwordLogin" required>
+                <label>PASSWORD</label>
+                <div class="input-close"></div>
+            </div>
+            <button type="submit" class="btn" id="btnLogin">LOGIN</button>
+            <div class="password-forgot" id="password-forgot"><div>PASSWORD FORGOTTEN?</div></div>
+        </form>
+        <div class="user-logged-in" id="user-logged-in" style="display: none;">
+            <p>You are logged in!</p>
+            <button id="btnLogout" class="btn">LOG OUT</button>
+        </div>
+    </div>
+
+
+    <!--        Modal user register-->
+
+    <div class="user-modal-register" id="user-modal-register">
+        <div class="user-modal-register-header">
+            <div class="back-arrow" id="back-arrow-register">
+                <div></div>
+            </div>
+            <div>
+                <div class="login-register">
+                    <div class="login" id="login">
+                        <div>LOGIN</div>
+                    </div>
+                    <div class="register">
+                        REGISTER
+                    </div>
+                </div>
+                <div class="welcome">WELCOME TO ANDIFI</div>
+            </div>
+            <div class="user-close-modal" id="user-close-register"></div>
+        </div>
+        <form class="user-modal-register-form">
+            <div class="register-name">
+                <div class="input-login-register input-register">
+                    <input type="text" id="firstNameRegister" required>
+                    <label>FIRST NAME</label>
+                    <div class="input-close"></div>
+                </div>
+                <div class="input-login-register  input-register">
+                    <input type="text" id="lastNameRegister" required>
+                    <label>LAST NAME</label>
+                    <div class="input-close"></div>
+                </div>
+            </div>
+            <div class="input-login-register">
+                <input type="text" id="emailRegister" required>
+                <label>EMAIL</label>
+                <div class="input-close"></div>
+            </div>
+            <div class="register-password">
+                <div class="input-login-register">
+                    <input type="password" id="passwordRegister" required>
+                    <label>PASSWORD</label>
+                    <div class="input-close"></div>
+                </div>
+                <div class="input-login-register" id="confirmPasswordWrapper">
+                    <input type="password" id="confirmPasswordRegister" required>
+                    <label>CONFIRM PASSWORD</label>
+                    <div class="input-close"></div>
+                </div>
+            </div>
+            <button type="submit" id="btnRegister" class="btn">REGISTER</button>
+        </form>
+    </div>
+
+    <!--        Modal user forgot password-->
+
+    <div class="user-modal-forgot-password" id="user-modal-forgot-password">
+        <div class="forgot-password-header">
+            <div class="back-arrow" id="back-arrow-forgot-password">
+                <div></div>
+            </div>
+            <div>
+                <div class="forgot-password-title">FORGOTTEN PASSWORD?</div>
+                <p class="forgot-password-para">PLEASE INSERT YOUR EMAIL, AND WE WILL SEND YOU A LINK TO RESET YOUR PASSWORD.</p>
+            </div>
+            <div class="user-close-modal" id="user-close-forgot-password"></div>
+        </div>
+        <form class="forgot-password-form">
+            <div class="input-login-register">
+                <input type="text" id="emailForgotPassword" required>
+                <label>EMAIL</label>
+                <div class="input-close"></div>
+            </div>
+            <button type="submit" class="btn" id="forgotPasswordBtn">SEND</button>
+        </form>
+    </div>
+</div>
+<!-- Loading Overlay -->
+<div id="loading-overlay">
+    <div class="loading-content">
+        <!-- Lottie animation -->
+        <div id="loading-animation" style="width: 500px; height: 250px;"></div>
+        <p>
+            <span class="loading-text">
+               Loading
+            </span>
+            <span id="loading-animation-ellipsis" style="width: 50px; height: 40px;"></span>
+        </p>
+    </div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+<script type="module" src="Home.js"></script>
+<script type="module" src="../Global.js"></script>
+
+</body>
+</html>

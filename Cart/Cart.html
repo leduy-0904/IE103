@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ANDIFI</title>
+    <link rel="stylesheet" href="../Global.css">
+    <link rel="stylesheet" href="./Cart.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libertinus+Keyboard&family=Rajdhani:wght@300;400;500;600;700&display=swap&family=Montserrat:wght@400;500;700&display=swap&family=Homemade+Apple&family=Outfit:wght@100..900" rel="stylesheet">
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+<div class="container">
+    <header class="header ">
+        <div class="grid wide">
+            <div class="row row-header">
+                <div class="col xxl-6 xl-6 l-5 m-4 c-4">
+                    <div class="header-left">
+                        <div class="menu-button" id="menu-button">
+                            <div class="hamburger-menu">
+                            </div>
+                            <div class="hamburger-menu-title">MENU</div>
+                        </div>
+                        <div class="autocomplete-search desktop">
+                            <div class="search">
+                                <div class="search-icon">
+                                    <i class="fa-solid fa-magnifying-glass"></i>
+                                </div>
+                                <input type="search" placeholder="Search" class="search-input" aria-label="Search"/>
+                                <div class="search-results">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col xxl-3 xl-3 l-4 m-4 m-o-1 c-4 no-gutters">
+                    <p class="logo">
+                        <a href="../Home/Home.html" style ="color : var(--text-color)">
+                            ANDIFI
+                        </a>
+                    </p>
+                </div>
+                <div class="col xxl-3 xl-3 l-3 m-3 c-4">
+                    <div class="header-right">
+                        <div class="user" id="user-button">
+                            <div class="user-icon"><i class="fa-regular fa-user"></i></div>
+                            <div class="user-title">
+                                USER
+                            </div>
+                        </div>
+                        <a href="../Cart/Cart.html" class="cart">
+                            <div class="cart-icon">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                            </div>
+                            <div class="cart-title">
+                                CART
+                            </div>
+                        </a>
+                        <div class="language-wrapper">
+                            <div class="language-button">
+
+                            </div>
+
+                            <div class="language-dropdown hidden">
+                                <ul>
+                                    <li data-lang="en">
+                                        <img src="../public/images/united-states.png" alt="">
+                                        <span>English</span>
+                                    </li>
+                                    <li data-lang="vi">
+                                        <img src="../public/images/vietnam.png" alt="">
+                                        <span>VietNam</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row row-autocomplete-search-responsive">
+                <div class="col l-12 m-12 c-12">
+                    <div class="autocomplete-search-responsive">
+                        <div class="search">
+                            <div class="search-icon">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </div>
+                            <input type="search" placeholder="Search" class="search-input" aria-label="Search"/>
+                            <div class="search-results">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </header>
+    <main class="content grid wide">
+        <div class="title-cart">
+        </div>
+        <div class="home-cart">
+        </div>
+        <div class="row row-cart">
+            <div class="col xxl-8 xl-8 l-12 m-12 c-12">
+                <div class="cart-products">
+
+                </div>
+            </div>
+            <div class="col xxl-4 xl-4 l-12 m-12 c-12">
+                <div class="cart-total">
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="grid wide">
+            <div class="row">
+                <div class="col xxl-3 xl-3 l-3 m-6 c-12">
+                    <div class="footer-list">
+                        <div class="footer-title">ANDIFI</div>
+                        <div class="footer-gmail">ANDIFI@gmail.com</div>
+                        <div class="footer-icon">
+                            <a href=""><i class="fa-regular fa-envelope"></i></a>
+                            <a href=""><i class="fa-brands fa-facebook"></i></a>
+                            <a href=""><i class="fa-brands fa-instagram"></i></a>
+                            <a href=""><i class="fa-brands fa-tiktok"></i></a>
+                            <a href=""><i class="fa-brands fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col xxl-3 xl-3 l-3 m-6 c-12">
+                    <div class="footer-list">
+                        <div class="footer-title">ACCOUNT</div>
+                        <a href="" class="footer-item">Order Status</a>
+                        <a href="" class="footer-item">ModSquad Rewards</a>
+                        <a href="" class="footer-item">Give 20%, Get 20%</a>
+                        <a href="" class="footer-item">Leave a Review</a>
+                        <a href="" class="footer-item">Your California Privacy Rights</a>
+                    </div>
+                </div>
+                <div class="col xxl-3 xl-3 l-3 m-6 c-12">
+                    <div class="footer-list">
+                        <div class="footer-title">HELP</div>
+                        <a class="footer-item" href="">FAQ</a>
+                        <a class="footer-item" href="">Return Policy</a>
+                        <a class="footer-item" href="">Shipping Information</a>
+                        <a class="footer-item" href="">Sizing Guide / Size Charts</a>
+                        <a class="footer-item" href="">Customer Care</a>
+                    </div>
+                </div>
+                <div class="col xxl-3 xl-3 l-3 m-6 c-12">
+                    <div class="footer-list">
+                        <div class="footer-title">COMPANY</div>
+                        <a href="" class="footer-item">About Us</a>
+                        <a href="" class="footer-item">The Mod Blog</a>
+                        <a href="" class="footer-item">Customer Testimonials</a>
+                        <a href="" class="footer-item">ANDIFI Gift Cards</a>
+                        <a href="" class="footer-item">Shop and Trade on ANDIFI</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-powered">
+            <div class="grid wide">
+                <div class="row row-powered">
+                    <div class="col xxl-9 xl-9 l-9 m-6 c-12 col-powered">
+                        <a class="footer-powered-text" href="">Copyright © 2025 ANDIFI Powered by Phòng khtc UIT.</a>
+                    </div>
+                    <div class="col xxl-3 xl-3 l-3 m-6 c-12 col-powered">
+                        <div class="footer-pay">
+                            <a href=""><i class="fa-brands fa-cc-paypal"></i></a>
+                            <a href=""><i class="fa-brands fa-cc-visa"></i></a>
+                            <a href=""><i class="fa-brands fa-cc-mastercard"></i></a>
+                            <a href=""><i class="fa-brands fa-cc-apple-pay"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</div>
+<div class="menu-modal" id="menu-modal">
+    <div class="menu-modal-left">
+        <header class="menu-modal-header">
+            <div>
+                <div class="menu-modal-title">MENU</div>
+            </div>
+            <div class="menu-modal-close" id="menu-modal-close">
+                <div></div>
+            </div>
+        </header>
+        <div class="menu-modal-list">
+        </div>
+    </div>
+    <div class="menu-modal-right">
+    </div>
+</div>
+<!--toast-->
+<div id="toast-container"></div>
+<!--        Modal user -->
+
+<div class="user-modal" id="user-modal">
+    <div class="user-modal-overlay">
+    </div>
+    <!--        Modal user login-->
+
+    <div class="user-modal-login" id="user-modal-login">
+        <div class="user-modal-login-header">
+            <div>
+                <div class="login-register">
+                    <div class="login">LOGIN</div>
+                    <div class="register" id="register">
+                        <div>REGISTER</div>
+                    </div>
+                </div>
+                <div class="login-icon" id="login-icon">
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <i class="fa-brands fa-google" id="googleLoginBtn"></i>
+                    <i class="fa-brands fa-apple"></i>
+                </div>
+            </div>
+            <div class="user-close-modal" id="user-close-modal"></div>
+        </div>
+        <form class="user-modal-login-form" id="user-modal-login-form">
+            <div class="input-login-register">
+                <input type="text" id="emailLogin" required >
+                <label>EMAIL</label>
+                <div class="input-close"></div>
+            </div>
+            <div class="input-login-register">
+                <input type="password" id="passwordLogin" required>
+                <label>PASSWORD</label>
+                <div class="input-close"></div>
+            </div>
+            <button type="submit" class="btn" id="btnLogin">LOGIN</button>
+            <div class="password-forgot" id="password-forgot"><div>PASSWORD FORGOTTEN?</div></div>
+        </form>
+        <div class="user-logged-in" id="user-logged-in" style="display: none;">
+            <p>You are logged in!</p>
+            <button id="btnLogout" class="btn">LOG OUT</button>
+        </div>
+    </div>
+
+
+    <!--        Modal user register-->
+
+    <div class="user-modal-register" id="user-modal-register">
+        <div class="user-modal-register-header">
+            <div class="back-arrow" id="back-arrow-register">
+                <div></div>
+            </div>
+            <div>
+                <div class="login-register">
+                    <div class="login" id="login">
+                        <div>LOGIN</div>
+                    </div>
+                    <div class="register">
+                        REGISTER
+                    </div>
+                </div>
+                <div class="welcome">WELCOME TO ANDIFI</div>
+            </div>
+            <div class="user-close-modal" id="user-close-register"></div>
+        </div>
+        <form class="user-modal-register-form">
+            <div class="register-name">
+                <div class="input-login-register input-register">
+                    <input type="text" id="firstNameRegister" required>
+                    <label>FIRST NAME</label>
+                    <div class="input-close"></div>
+                </div>
+                <div class="input-login-register  input-register">
+                    <input type="text" id="lastNameRegister" required>
+                    <label>LAST NAME</label>
+                    <div class="input-close"></div>
+                </div>
+            </div>
+            <div class="input-login-register">
+                <input type="text" id="emailRegister" required>
+                <label>EMAIL</label>
+                <div class="input-close"></div>
+            </div>
+            <div class="register-password">
+                <div class="input-login-register">
+                    <input type="password" id="passwordRegister" required>
+                    <label>PASSWORD</label>
+                    <div class="input-close"></div>
+                </div>
+                <div class="input-login-register" id="confirmPasswordWrapper">
+                    <input type="password" id="confirmPasswordRegister" required>
+                    <label>CONFIRM PASSWORD</label>
+                    <div class="input-close"></div>
+                </div>
+            </div>
+            <button type="submit" id="btnRegister" class="btn">REGISTER</button>
+        </form>
+    </div>
+
+    <!--        Modal user forgot password-->
+
+    <div class="user-modal-forgot-password" id="user-modal-forgot-password">
+        <div class="forgot-password-header">
+            <div class="back-arrow" id="back-arrow-forgot-password">
+                <div></div>
+            </div>
+            <div>
+                <div class="forgot-password-title">FORGOTTEN PASSWORD?</div>
+                <p class="forgot-password-para">PLEASE INSERT YOUR EMAIL, AND WE WILL SEND YOU A LINK TO RESET YOUR PASSWORD.</p>
+            </div>
+            <div class="user-close-modal" id="user-close-forgot-password"></div>
+        </div>
+        <form class="forgot-password-form">
+            <div class="input-login-register">
+                <input type="text" id="emailForgotPassword" required>
+                <label>EMAIL</label>
+                <div class="input-close"></div>
+            </div>
+            <button type="submit" class="btn" id="forgotPasswordBtn">SEND</button>
+        </form>
+    </div>
+</div>
+
+<!-- Loading Overlay -->
+<div id="loading-overlay">
+    <div class="loading-content">
+        <!-- Lottie animation -->
+        <div id="loading-animation" style="width: 500px; height: 250px;"></div>
+        <p>
+            <span class="loading-text">
+               Loading
+            </span>
+            <span id="loading-animation-ellipsis" style="width: 50px; height: 40px;"></span>
+        </p>
+    </div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+<script type="module" src="./Cart.js"></script>
+<script type="module" src="../Global.js"></script>
+</body>
+</html>

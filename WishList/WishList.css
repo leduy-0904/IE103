@@ -1,0 +1,188 @@
+.title-wishlist {
+    display: flex;
+    font-size: 3rem;
+    align-items: center;
+    gap: 15px;
+    font-weight: 500;
+    height: 150px;
+}
+.title-wishlist > p{
+    font-size: 2.6rem;
+}
+.home-wishlist{
+    display: flex;
+    font-size: 1.8rem;
+    height: 100px;
+    gap: 5px;
+}
+.home-wishlist > a{
+    color: #a09f9c;
+    transition: color 0.3s ease;
+}
+.home-wishlist > a:hover{
+    color: #000008;
+}
+.box-wishlist{
+    background-color:  white;
+    height: 720px;
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+.row-wishlist{
+    padding: 50px 50px 20px 50px;
+}
+.production{
+    width: 100%;
+    cursor: pointer;
+    margin-bottom: 30px;
+}
+.production > img {
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    height: 430px;
+}
+.info{
+    margin-top: 20px;
+}
+.name{
+    font-size: 1.7rem;
+    font-weight: 500;
+    height: 50px;
+    margin-bottom: 10px;
+}
+.price-trash{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.price{
+    font-size: 1.4rem;
+    color: #a09f9c;
+    transition: color 0.3s ease-in-out;
+}
+.price:hover{
+    color: #000008;
+}
+.trash{
+    width: 20px;
+    margin-top: 10px;
+    color: #a09f9c;
+    transition: color 0.3s ease;
+}
+.trash:hover{
+    cursor: pointer;
+    color: #000008;
+}
+.addCart-button{
+    margin-top: 10px;
+    width: 100%;
+    height: 50px;
+    background-color: #000008;
+    border-radius: 5px;
+    color: white;
+    font-size: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease-in-out;
+}
+.addCart-button:hover{
+    box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+    transform: translateY(-5px);
+}
+
+/*Mobile and Tablet*/
+@media only screen and (max-width: 82.5em) {
+    .title-wishlist{
+        font-size: 2.4rem;
+        height: 120px;
+    }
+    .title-wishlist > p{
+        font-size: 2.2rem;
+    }
+    .home-wishlist{
+        font-size: 1.6rem;
+        height: 80px;
+    }
+    .box-wishlist{
+        height: auto;
+        max-height: 600px;
+    }
+    .name{
+        font-size: 1.6rem;
+    }
+    .price{
+        font-size: 1.3rem;
+    }
+    .addCart-button{
+        font-size: 1.8rem;
+        height: 45px;
+    }
+}
+
+/*Mobile*/
+@media only screen and (max-width: 46.25em){
+    .title-wishlist{
+        font-size: 2rem;
+        height: 100px;
+    }
+    .title-wishlist > p{
+        font-size: 2rem;
+    }
+    .home-wishlist{
+        font-size: 1.4rem;
+        height: 60px;
+    }
+    .box-wishlist{
+        max-height: 500px;
+    }
+    .row-wishlist{
+        padding: 30px 20px 15px 20px;
+    }
+    .production > img{
+        height: 300px;
+    }
+    .name{
+        font-size: 1.4rem;
+        height: 40px;
+    }
+    .price{
+        font-size: 1.2rem;
+    }
+    .addCart-button{
+        font-size: 1.6rem;
+        height: 45px;
+    }
+}
+
+/*Tablet*/
+@media only screen and (min-width: 46.25em) and (max-width: 64.1em) {
+    .title-wishlist{
+        font-size: 2.4rem;
+        height: 120px;
+    }
+    .title-wishlist > p{
+        font-size: 2.2rem;
+    }
+    .home-wishlist{
+        font-size: 1.6rem;
+        height: 80px;
+    }
+}
+
+/*Desktop vừa (1024px - 1320px) - giống Tablet*/
+@media (min-width: 64.1em) and (max-width: 82.5em){
+    .title-wishlist{
+        font-size: 2.4rem;
+        height: 120px;
+    }
+    .title-wishlist > p{
+        font-size: 2.2rem;
+    }
+    .home-wishlist{
+        font-size: 1.6rem;
+        height: 80px;
+    }
+}
